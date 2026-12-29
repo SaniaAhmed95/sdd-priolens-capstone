@@ -1,0 +1,19 @@
+{
+  "name": "priolens",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/rice.test.cjs",
+    "test:all": "npm test && npm --prefix api test && npm --prefix web test && npm --prefix jira test",
+    "dev": "npm --prefix web run dev"
+  },
+  "dependencies": {
+    "decimal.js": "^10.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  },
+  "private": true
+}
